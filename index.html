@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人作品集</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">首页</a></li>
+                <li><a href="#about">关于我</a></li>
+                <li><a href="#portfolio">作品集</a></li>
+                <li><a href="#contact">联系方式</a></li>
+            </ul>
+        </nav>
+        <div class="hero" id="home">
+            <h1>你好，我是<span class="highlight">设计师姓名</span></h1>
+            <p>专注于前端开发与UI设计的创意工作者</p>
+            <a href="#portfolio" class="btn">查看我的作品</a>
+        </div>
+    </header>
+
+    <section id="about">
+        <div class="container">
+            <h2>关于我</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://picsum.photos/id/64/300/300" alt="个人照片">
+                </div>
+                <div class="about-text">
+                    <p>我是一名充满激情的设计师和开发者，拥有超过X年的工作经验。我专注于创建美观、实用且用户友好的数字体验。</p>
+                    <p>我的技能包括HTML5、CSS3、JavaScript、响应式设计以及UI/UX设计。我热爱解决问题并不断学习新技术。</p>
+                    <div class="skills">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                        <span>React</span>
+                        <span>UI设计</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio">
+        <div class="container">
+            <h2>我的作品</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <img src="https://picsum.photos/id/1/600/400" alt="项目1">
+                    <div class="portfolio-overlay">
+                        <h3>项目名称1</h3>
+                        <p>项目描述1</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://picsum.photos/id/2/600/400" alt="项目2">
+                    <div class="portfolio-overlay">
+                        <h3>项目名称2</h3>
+                        <p>项目描述2</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://picsum.photos/id/3/600/400" alt="项目3">
+                    <div class="portfolio-overlay">
+                        <h3>项目名称3</h3>
+                        <p>项目描述3</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://picsum.photos/id/4/600/400" alt="项目4">
+                    <div class="portfolio-overlay">
+                        <h3>项目名称4</h3>
+                        <p>项目描述4</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>联系我</h2>
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">姓名</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">邮箱</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">留言</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">发送消息</button>
+                </form>
+                <div class="contact-info">
+                    <p><strong>邮箱:</strong> contact@example.com</p>
+                    <p><strong>电话:</strong> +86 123 4567 8910</p>
+                    <p><strong>地址:</strong> 中国上海市</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="#" target="_blank">GitHub</a>
+                <a href="#" target="_blank">LinkedIn</a>
+                <a href="#" target="_blank">Behance</a>
+                <a href="#" target="_blank">Dribbble</a>
+            </div>
+            <p>&copy; 2023 个人作品集. 保留所有权利.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
